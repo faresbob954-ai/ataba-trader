@@ -1,158 +1,268 @@
 <!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>تاجر العتبة</title>
 <meta name="theme-color" content="#c8841a"><link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAADEUlEQVR4nO3bvWoUURiA4YkELyB9KjuDtSJiZRdY6xSCpZ1NCi/BwsbOUrBIbSCdlZXW1rkVsRgIgjHqvrszs/g85c7OnAP78rF/s3d0eDDAum7NvQF2m4BIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEj2J1jj6T2ZzuPjt+/bXsJLSyIgEgGRCIhEQCQCIhEQyRTfA60e3i6n33/5qZz+9e2TXVy6rz4Mw8e7j+IV/sgEIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASPaODg+2vcaXzx+2vQTXevD42baXMIFIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGR7M+9AYZhGM7eHP/64MnpxfQ7+VcCmtmYzmp153eHFp6RgGZzQzqj8dDCMxLQPM7eHN+Qzs+uMlpmQ/9pQK+ev9j4NV+/f/eXz/z7eq6sVneW2ZBPYVNbo57R2NDG9xMJaFJr1zNaYEMCIhHQdOL4GS1tCAmIREAT2cj4GS1qCAmIREAkAiIREImASAREIiASAU3k5PTi/PxyI5c6P79czs/yAiIR0HQ2MoQWNX4GAREJaFJxCC1t/AwCmt7aDS2wnkFAs1ijoWXWM/y3f6qf3cnpxR9v6xmNqS2znkFAMxqbuCGjhaczEtDMfs7o2kMLJ6BF2IlWruVNNImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREMne0eHB3Htgh5lAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERPIDJip7aGFZhjAAAAAASUVORK5CYII="><link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAADEUlEQVR4nO3bvWoUURiA4YkELyB9KjuDtSJiZRdY6xSCpZ1NCi/BwsbOUrBIbSCdlZXW1rkVsRgIgjHqvrszs/g85c7OnAP78rF/s3d0eDDAum7NvQF2m4BIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEj2J1jj6T2ZzuPjt+/bXsJLSyIgEgGRCIhEQCQCIhEQyRTfA60e3i6n33/5qZz+9e2TXVy6rz4Mw8e7j+IV/sgEIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASPaODg+2vcaXzx+2vQTXevD42baXMIFIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGR7M+9AYZhGM7eHP/64MnpxfQ7+VcCmtmYzmp153eHFp6RgGZzQzqj8dDCMxLQPM7eHN+Qzs+uMlpmQ/9pQK+ev9j4NV+/f/eXz/z7eq6sVneW2ZBPYVNbo57R2NDG9xMJaFJr1zNaYEMCIhHQdOL4GS1tCAmIREAT2cj4GS1qCAmIREAkAiIREImASAREIiASAU3k5PTi/PxyI5c6P79czs/yAiIR0HQ2MoQWNX4GAREJaFJxCC1t/AwCmt7aDS2wnkFAs1ijoWXWM/y3f6qf3cnpxR9v6xmNqS2znkFAMxqbuCGjhaczEtDMfs7o2kMLJ6BF2IlWruVNNImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREMne0eHB3Htgh5lAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERPIDJip7aGFZhjAAAAAASUVORK5CYII=">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
-<title>تاجر العتبة</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:#2b1d12;color:#3a2412;font-family:Tahoma,"Segoe UI",Arial,sans-serif;min-height:100vh}
-#app{max-width:760px;margin:0 auto;padding:12px;padding-bottom:40px}
-.card{background:#f6e7c8;border-radius:14px;padding:12px;margin:10px 0;box-shadow:0 2px 0 #0004}
-h1{color:#ffd277;text-align:center;margin:8px 0}h2{margin:4px 0 8px;font-size:18px}
-.top{display:flex;gap:6px;flex-wrap:wrap}.stat{flex:1;min-width:90px;background:#fff3d6;border-radius:10px;padding:6px;text-align:center;font-size:13px}
-.stat b{display:block;font-size:17px}
-button{font:inherit;border:0;border-radius:10px;padding:10px 14px;background:#c8841a;color:#fff;font-weight:bold;cursor:pointer;min-height:44px}
-button:disabled{opacity:.4;cursor:not-allowed}button.alt{background:#6b3f1d}button.big{width:100%;font-size:18px;margin-top:8px}button.sm{padding:6px 10px;min-height:38px}
-.row{display:flex;align-items:center;gap:6px;padding:8px 0;border-bottom:1px solid #0002;flex-wrap:wrap}.row:last-child{border:0}
-.row .nm{flex:1 1 120px;font-weight:bold}.row .info{font-size:12px;opacity:.85;flex:2 1 160px}
-.ev{background:#fff3d6;border-right:5px solid #c8841a}.good{color:#1c7a2d}.bad{color:#b3261e}
-.center{text-align:center}.log div{padding:3px 0;font-size:14px}
-.pr{display:flex;align-items:center;gap:4px}.pr span{min-width:54px;text-align:center;font-weight:bold}
-</style></head><body><div id="app"></div>
+html,body{margin:0;height:100%;background:#2b2118;font-family:Tahoma,Arial,sans-serif;color:#fff;overflow:hidden;touch-action:none;user-select:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+#hud{position:fixed;top:0;left:0;right:0;display:flex;gap:6px;flex-wrap:wrap;padding:6px;pointer-events:none}
+.chip{background:rgba(30,20,10,.78);border-radius:10px;padding:5px 10px;font-size:14px;font-weight:bold}
+#carry{display:flex;gap:4px;align-items:center}
+#carry canvas{position:static;width:26px;height:26px}
+#toast{position:fixed;top:56px;left:50%;transform:translateX(-50%);background:rgba(255,236,170,.96);color:#3a2a10;border-radius:12px;padding:8px 14px;font-size:15px;font-weight:bold;max-width:90vw;text-align:center;opacity:0;transition:opacity .25s;pointer-events:none}
+#toast.on{opacity:1}
+#hint{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(30,20,10,.8);border-radius:12px;padding:6px 12px;font-size:13px;pointer-events:none}
+#act{position:fixed;right:18px;bottom:22px;width:84px;height:84px;border-radius:50%;border:3px solid #ffd77a;background:rgba(255,200,80,.35);color:#fff;font:bold 18px Tahoma;display:none}
+#joy{position:fixed;left:18px;bottom:22px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.3);display:none}
+#knob{position:absolute;left:45px;top:45px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.5)}
+body.touch #act,body.touch #joy{display:block}
+body.touch #hint{display:none}
+#ov{position:fixed;inset:0;background:rgba(20,12,6,.88);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;text-align:center;padding:20px;line-height:1.7}
+#ov.off{display:none}
+#ov h1{margin:0;color:#ffd77a}
+#ov button{font:bold 20px Tahoma;padding:10px 28px;border-radius:12px;border:0;background:#ffd77a;color:#3a2a10}
+bdi{unicode-bidi:isolate;direction:ltr}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="hud"><span class="chip" id="hCash"></span><span class="chip" id="hDay"></span><span class="chip" id="hTime"></span><span class="chip" id="hCarry"><span id="carry"></span></span></div>
+<div id="toast"></div>
+<div id="hint">حرّك: الأسهم أو WASD · تفاعل: E أو المسافة</div>
+<div id="joy"><div id="knob"></div></div><button id="act">تفاعل</button>
+<div id="ov"><h1>تاجر العتبة</h1><div id="ovt"></div><button id="up" style="display:none;font-size:15px;background:#fff3d6"></button><button id="go">ابدأ</button><button id="rs" style="font-size:13px;background:#8a6a4a;color:#fff;display:none">ابدأ من الأول</button></div>
 <script>
-'use strict';
-const DAYS=14,KEY='ataba-trader-save-v1';
-const GOODS=[
-{id:'tom',n:'طماطم',cost:10,mkt:14,spoil:.5},
-{id:'rice',n:'رز',cost:28,mkt:36,spoil:0},
-{id:'sugar',n:'سكر',cost:30,mkt:38,spoil:0},
-{id:'oil',n:'زيت',cost:60,mkt:75,spoil:0},
-{id:'tea',n:'شاي',cost:45,mkt:58,spoil:0},
-{id:'soap',n:'صابون',cost:15,mkt:20,spoil:0}];
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const $=id=>document.getElementById(id);
+const W=1800,H=1000;
+const ITEMS={tom:{n:'طماطم',w:7,r:12},dat:{n:'تمر',w:15,r:24},tea:{n:'شاي',w:20,r:32},fab:{n:'قماش',w:40,r:65}};
 const EVENTS=[
-{t:'يوم عادي في العتبة. الزباين ماشية طبيعي.',d:{},all:1},
-{t:'موسم رمضان قرب! الزباين بتشتري أكتر، والرز والسكر والزيت غلُوا.',all:1.5,p:{rice:1.2,sugar:1.25,oil:1.15}},
-{t:'الجو حر والمعروض من الطماطم قليل. السعر طلع.',all:1,p:{tom:1.5},dem:{tom:.8}},
-{t:'تجار الجملة عاملين خصم على الزيت والشاي!',all:1,p:{oil:.8,tea:.8}},
-{t:'مطر ومشاوير قليلة. الزباين أقل النهارده.',all:.65},
-{t:'أول الشهر والمرتبات نزلت. الزباين مبسوطة وبتشتري.',all:1.4},
-{t:'أزمة سكر في السوق. السعر غالي والطلب عليه عالي.',all:1,p:{sugar:1.4},dem:{sugar:1.4}},
-{t:'حملة تنضيف في الحي. الصابون عليه إقبال.',all:1,dem:{soap:1.8}},
-{t:'مفتش التموين عدّى وراجع الأسعار. اللي بيبالغ بيخسر زباين.',all:1,strict:1}];
-const SV={
-tom:'<svg viewBox="0 0 32 32" width="28" height="28"><circle cx="16" cy="18" r="11" fill="#d62d20"/><path d="M10 9l6 4 6-4-3-3-3 2-3-2z" fill="#2e8b3a"/></svg>',
-rice:'<svg viewBox="0 0 32 32" width="28" height="28"><path d="M4 14h24a12 12 0 01-24 0z" fill="#8a5a2b"/><path d="M6 14a10 7 0 0120 0z" fill="#fff"/></svg>',
-sugar:'<svg viewBox="0 0 32 32" width="28" height="28"><rect x="5" y="14" width="12" height="12" fill="#fff" stroke="#999"/><rect x="16" y="10" width="11" height="11" fill="#f4f4f4" stroke="#999"/></svg>',
-oil:'<svg viewBox="0 0 32 32" width="28" height="28"><rect x="11" y="3" width="10" height="6" fill="#555"/><rect x="8" y="9" width="16" height="21" rx="4" fill="#e8b923"/></svg>',
-tea:'<svg viewBox="0 0 32 32" width="28" height="28"><path d="M5 12h18v8a8 8 0 01-8 8h-2a8 8 0 01-8-8z" fill="#8b4a1e"/><path d="M23 14h3a3 3 0 010 7h-3" fill="none" stroke="#8b4a1e" stroke-width="2.5"/></svg>',
-soap:'<svg viewBox="0 0 32 32" width="28" height="28"><rect x="4" y="11" width="24" height="14" rx="6" fill="#4aa3df"/><circle cx="24" cy="7" r="3" fill="#bfe3f7"/></svg>'};
-const SHOP='<svg viewBox="0 0 32 32" width="30" height="30" style="vertical-align:middle"><rect x="4" y="14" width="24" height="14" fill="#f3dfb5"/><path d="M3 14l2-8h22l2 8z" fill="#c8841a"/><rect x="13" y="19" width="6" height="9" fill="#6b3f1d"/></svg>';
-const SG=(v,neg)=>{v=Math.round(v);return v<0?neg+' '+N(-v):N(v)};
-const N=x=>'<bdi dir="ltr">'+x+'</bdi>';
-const rnd=(a,b)=>a+Math.random()*(b-a);
-let S=null;
-function fresh(){return{day:1,cash:5000,cap:60,lvl:1,stock:{},cost:{},price:{},buy:{},wh:{},ev:null,phase:'plan',log:[],sold:0,profit:0,hist:[],invest:0,start:5000,best:0,started:Date.now()}}
-function rollDay(){
- const ev=Math.random()<.2&&S.day>1?EVENTS[0]:EVENTS[S.day===1?0:1+Math.floor(Math.random()*(EVENTS.length-1))];
- S.ev=EVENTS.indexOf(ev);
- GOODS.forEach(g=>{const m=(ev.p&&ev.p[g.id])||1;S.wh[g.id]=Math.max(1,Math.round(g.cost*m*rnd(.92,1.1)));
-  S.buy[g.id]=0; if(S.price[g.id]==null)S.price[g.id]=g.mkt;});
- S.phase='plan';
+ {t:'النهارده في فرح في الحي: الناس عايزة تمر وشاي أكتر',up:{dat:1.35,tea:1.3},wm:{}},
+ {t:'موسم الطماطم: الجملة رخيصة والبيع عادي',up:{},wm:{tom:0.7}},
+ {t:'الجو بارد: الشاي مطلوب جداً',up:{tea:1.45},wm:{}},
+ {t:'يوم عادي في العتبة، السوق ماشي',up:{},wm:{}},
+ {t:'وصلت شحنة قماش جديدة: الجملة أرخص شوية',up:{fab:1.2},wm:{fab:0.85}}];
+const SAVE='ataba-world-v2';let sv={};try{sv=JSON.parse(localStorage.getItem(SAVE)||'{}')}catch(e){}
+const G={cash:sv.cash||300,day:sv.day||1,t:0,dayLen:150,carry:[],cap:sv.cap||6,served:0,missed:0,earned:0,spent:0,run:false,ev:EVENTS[3],wm:{},up:{},mult:{}};
+const P={x:640,y:520,vx:0,vy:0,face:1,ph:0};
+// solid rects [x,y,w,h]
+const S=[];
+function wh(x,y){ // open front warehouse with door gap
+ S.push([x,y,400,22],[x,y,22,300],[x+378,y,22,300],[x,y+278,120,22],[x+280,y+278,120,22]);}
+wh(80,80);wh(620,80);
+// crate stacks (interactables)
+const STACKS=[{id:'tom',x:150,y:150},{id:'dat',x:350,y:150},{id:'tea',x:690,y:150},{id:'fab',x:890,y:150}];
+STACKS.forEach(s=>S.push([s.x-45,s.y-30,90,60]));
+// decorative stalls
+const DECO=[{x:1150,y:100,c:'#c0392b',t:'توابل'},{x:1380,y:100,c:'#2e86c1',t:'أحذية'},{x:1600,y:100,c:'#27ae60',t:'خضار'},
+ {x:100,y:760,c:'#8e44ad',t:'حلويات'},{x:340,y:760,c:'#d68910',t:'نحاس'},{x:1200,y:770,c:'#cb4335',t:'عطارة'},{x:1450,y:770,c:'#1f8a70',t:'ملابس'}];
+DECO.forEach(d=>S.push([d.x,d.y+30,180,90]));
+const STALL={x:760,y:760,w:280,h:60};S.push([STALL.x,STALL.y,STALL.w,STALL.h]);
+S.push([0,0,W,20],[0,H-20,W,20],[0,0,20,H],[W-20,0,20,H]);
+function hit(x,y,r){for(const s of S){const cx=Math.max(s[0],Math.min(x,s[0]+s[2])),cy=Math.max(s[1],Math.min(y,s[1]+s[3]));if((x-cx)**2+(y-cy)**2<r*r)return true}return false}
+// NPCs
+const NPCS=[];
+const SKIN=['#f1c27d','#d9a066','#b9814f','#8d5a34'];
+const rnd=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.floor(Math.random()*a.length)];
+function mk(o){return Object.assign({x:0,y:0,tx:0,ty:0,sp:50,ph:Math.random()*6,skin:pick(SKIN),body:'#d8cfc0',kind:'man',pause:0,face:1,box:false},o)}
+NPCS.push(mk({role:'owner',name:'الحاج محمود',x:290,y:330,body:'#e8e0d0',kind:'hajj',tip:'الطماطم عندي النهارده بسعر كويس. اشتري كمية وبيعها قدام دكانك.',sp:0}));
+NPCS.push(mk({role:'owner',name:'الحاج سيد',x:830,y:330,body:'#4a6fa5',kind:'hajj',tip:'الشاي والقماش مطلوبين. الأسعار بتتغير كل يوم، خلّي بالك.',sp:0}));
+const VEND=[[1240,200,'#c0392b'],[1470,200,'#2e86c1'],[1690,200,'#27ae60'],[190,860,'#8e44ad'],[430,860,'#d68910'],[1290,870,'#cb4335'],[1540,870,'#1f8a70']];
+VEND.forEach(v=>NPCS.push(mk({role:'vend',x:v[0],y:v[1],body:v[2],sp:0})));
+for(let i=0;i<4;i++)NPCS.push(mk({role:'walker',x:rnd(100,1700),y:rnd(450,700),body:pick(['#7f8c8d','#a04000','#2874a6','#117864']),kind:pick(['man','woman']),box:i<2,sp:rnd(35,55)}));
+const CUST=[];
+const SLOTS=[{x:810,y:735},{x:870,y:735},{x:930,y:735},{x:990,y:735}];
+const CART={x:-200,y:600,ph:0};
+function spawnCust(){
+ const slot=SLOTS.find(s=>!CUST.some(c=>c.slot===s));if(!slot)return;
+ const left=Math.random()<.5,woman=Math.random()<.5;
+ const ids=Object.keys(ITEMS);
+ CUST.push(mk({role:'cust',x:left?20:W-20,y:rnd(480,680),slot,want:pick(ids),body:woman?pick(['#8e44ad','#c0392b','#16a085']):pick(['#2c3e50','#6e5a3c','#566573']),kind:woman?'woman':'man',sp:70,state:'in',pat:30,maxPat:30,exit:left?W+40:-40}));
 }
-function mktPrice(g){const ev=EVENTS[S.ev];return g.mkt*((ev.p&&ev.p[g.id])||1)}
-function used(){return GOODS.reduce((a,g)=>a+(S.stock[g.id]||0),0)}
-function plannedQty(){return GOODS.reduce((a,g)=>a+(S.buy[g.id]||0),0)}
-function plannedCost(){return GOODS.reduce((a,g)=>a+(S.buy[g.id]||0)*S.wh[g.id],0)}
-function setBuy(id,q){
- q=Math.max(0,Math.floor(q));const other=plannedCost()-S.buy[id]*S.wh[id];
- const space=S.cap-used()-(plannedQty()-S.buy[id]);
- const byCash=Math.floor((S.cash-other)/S.wh[id]);
- S.buy[id]=Math.max(0,Math.min(q,space,byCash));render();
+function price(id){return Math.round(ITEMS[id].w*(G.wm[id]||1)*(0.9+0.2*G.rv[id]))}
+function retail(id){return Math.round(ITEMS[id].r*(G.up[id]||1))}
+function newDay(){
+ G.ev=pick(EVENTS);G.wm=G.ev.wm;G.up=G.ev.up;G.rv={};for(const k in ITEMS)G.rv[k]=Math.random();
+ G.t=0;G.served=0;G.missed=0;G.earned=0;G.spent=0;G.startCash=G.cash;CUST.length=0;P.x=640;P.y=520;G.carry=[];G.run=true;G.spawn=1;
+ toast(G.ev.t,3500);hud();
 }
-function setPrice(id,p){S.price[id]=Math.max(1,Math.min(999,Math.round(p)));render()}
-function rent(){return 100*S.lvl}
-function openShop(){
- if(S.phase!=='plan')return;
- const ev=EVENTS[S.ev];let log=[];
- // buy
- let spent=0;GOODS.forEach(g=>{const q=S.buy[g.id]||0;if(!q)return;
-  const c=q*S.wh[g.id];spent+=c;const old=S.stock[g.id]||0,oc=S.cost[g.id]||0;
-  S.stock[g.id]=old+q;S.cost[g.id]=(old*oc+c)/(old+q);S.buy[g.id]=0;});
- S.cash-=spent;if(spent)log.push(['اشتريت بضاعة بـ '+spent+' جنيه','']);
- // sell
- const base=Math.round(30*(1+(S.lvl-1)*.35)*ev.all);
- const n=Math.max(5,Math.round(base*rnd(.85,1.15)));
- let revenue=0,sold=0,lost=0,cogs=0;const per={};
- for(let i=0;i<n;i++){
-  const w=GOODS.map(g=>(ev.dem&&ev.dem[g.id])||1);let t=w.reduce((a,b)=>a+b,0)*Math.random(),k=0;
-  while(k<w.length-1&&t>w[k]){t-=w[k];k++}
-  const g=GOODS[k],m=mktPrice(g),p=S.price[g.id];
-  const ratio=p/m;const tol=ev.strict?1.08:1.25;
-  let prob=ratio<=1?1:Math.max(0,1-(ratio-1)*(1/(tol-1)));
-  if(ratio<.8)prob=1;
-  if(Math.random()>prob){lost++;continue}
-  const have=S.stock[g.id]||0;if(have<=0){lost++;continue}
-  const q=Math.min(have,1+Math.floor(Math.random()*3));
-  S.stock[g.id]-=q;revenue+=q*p;cogs+=q*(S.cost[g.id]||0);sold+=q;per[g.id]=(per[g.id]||0)+q;
+function toast(t,ms=2200){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),ms)}
+function itemIcon(c,id,x,y,s){
+ c.save();c.translate(x,y);c.scale(s,s);
+ if(id==='tom'){c.fillStyle='#d62d20';c.beginPath();c.arc(0,1,8,0,7);c.fill();c.fillStyle='#2e9a3a';c.fillRect(-4,-9,8,3)}
+ else if(id==='dat'){c.fillStyle='#6b3410';for(const[dx,dy]of[[-5,2],[3,3],[0,-4]]){c.beginPath();c.ellipse(dx,dy,5,3.2,.5,0,7);c.fill()}}
+ else if(id==='tea'){c.fillStyle='#a8321e';c.fillRect(-7,-8,14,16);c.fillStyle='#f4d35e';c.fillRect(-7,-2,14,4);c.fillStyle='#2e7d32';c.beginPath();c.ellipse(0,-5,3,2,0,0,7);c.fill()}
+ else{c.fillStyle='#2874a6';c.fillRect(-8,-6,16,12);c.fillStyle='#f1c40f';c.fillRect(-8,-2,16,3);c.fillStyle='#fff';c.beginPath();c.arc(8,0,5,-1.57,1.57);c.fill();c.fillStyle='#1b4f72';c.beginPath();c.arc(8,0,2,0,7);c.fill()}
+ c.restore();
+}
+function hud(){
+ $('hCash').innerHTML='الفلوس: <bdi>'+G.cash+'</bdi> ج';
+ $('hDay').innerHTML='اليوم <bdi>'+G.day+'</bdi>';
+ const left=Math.max(0,G.dayLen-G.t),h=8+Math.floor((G.t/G.dayLen)*10);
+ $('hTime').innerHTML='الساعة <bdi>'+(h>12?h-12:h)+':00</bdi> '+(h>=12?'م':'ص');
+ const el=$('carry');el.innerHTML='شايل <bdi>'+G.carry.length+'/'+G.cap+'</bdi> ';
+ G.carry.forEach(id=>{const k=document.createElement('canvas');k.width=k.height=52;itemIcon(k.getContext('2d'),id,26,26,2.2);el.appendChild(k)});
+}
+// input
+const keys={};addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=1;if(['e',' ','enter'].includes(e.key.toLowerCase())){e.preventDefault();act()}if(e.key.startsWith('Arrow'))e.preventDefault()});
+addEventListener('keyup',e=>keys[e.key.toLowerCase()]=0);
+let jx=0,jy=0;const joy=$('joy'),knob=$('knob');
+function jm(e){const r=joy.getBoundingClientRect(),cx=r.left+65,cy=r.top+65;let dx=e.clientX-cx,dy=e.clientY-cy;const d=Math.hypot(dx,dy),m=55;if(d>m){dx*=m/d;dy*=m/d}jx=dx/m;jy=dy/m;knob.style.left=45+dx+'px';knob.style.top=45+dy+'px'}
+joy.addEventListener('pointerdown',e=>{joy.setPointerCapture(e.pointerId);jm(e)});joy.addEventListener('pointermove',e=>{if(e.buttons||e.pressure)jm(e)});
+const jend=()=>{jx=jy=0;knob.style.left=knob.style.top='45px'};joy.addEventListener('pointerup',jend);joy.addEventListener('pointercancel',jend);
+$('act').addEventListener('pointerdown',e=>{e.preventDefault();act()});
+if('ontouchstart' in window||navigator.maxTouchPoints>0)document.body.classList.add('touch');
+// interaction
+function near(){
+ let best=null,bd=1e9;
+ const cand=[];
+ STACKS.forEach(s=>cand.push({k:'stack',s,x:s.x,y:s.y+30,r:135}));
+ NPCS.filter(n=>n.role==='owner').forEach(n=>cand.push({k:'owner',n,x:n.x,y:n.y,r:70}));
+ cand.push({k:'stall',x:STALL.x+STALL.w/2,y:STALL.y,r:150});
+ for(const c of cand){const d=Math.hypot(P.x-c.x,P.y-c.y);if(d<c.r&&d<bd){bd=d;best=c}}
+ return best;
+}
+function act(){
+ if(!G.run)return;const c=near();if(!c){toast('مفيش حاجة قريبة. امشي ناحية المخزن أو الدكان.');return}
+ if(c.k==='stack'){const id=c.s.id,p=price(id);
+  if(G.carry.length>=G.cap){toast('إيدك مليانة. روح بيع اللي معاك الأول.');return}
+  if(G.cash<p){toast('مفيش فلوس كفاية. السعر '+p+' ج.');return}
+  G.cash-=p;G.spent+=p;G.carry.push(id);toast('اشتريت '+ITEMS[id].n+' بـ '+p+' ج');
+ }else if(c.k==='owner'){toast(c.n.name+': '+c.n.tip,4000)}
+ else{
+  const w=CUST.filter(u=>u.state==='wait').sort((a,b)=>a.pat-b.pat);
+  if(!w.length){toast('مفيش زبون مستني دلوقتي.');return}
+  const u=w.find(u=>G.carry.includes(u.want));
+  if(!u){toast('الزبون عايز '+ITEMS[w[0].want].n+' ومعاكش منه. روح المخزن.');return}
+  G.carry.splice(G.carry.indexOf(u.want),1);
+  const r=retail(u.want);G.cash+=r;G.earned+=r;G.served++;u.state='out';u.happy=1;u.tx=u.exit;u.ty=rnd(480,680);
+  toast('بعت '+ITEMS[u.want].n+' بـ '+r+' ج (ربح '+(r-ITEMS[u.want].w)+' تقريباً)');
  }
- S.sold+=sold;
- log.push(['بعت '+sold+' قطعة بإيراد '+revenue+' جنيه (ربح المبيعات قبل المصاريف: '+SG(revenue-cogs,'خسارة')+')','good']);
- if(lost)log.push(['خسرت '+lost+' زبون (بضاعة خلصت أو السعر عالي)',lost>8?'bad':'']);
- // spoil
- let spoiled=0;GOODS.forEach(g=>{if(g.spoil&&S.stock[g.id]){const x=Math.ceil(S.stock[g.id]*g.spoil);S.stock[g.id]-=x;spoiled+=x*(S.cost[g.id]||0);log.push(['باظ '+x+' '+g.n+' (خسارة '+Math.round(x*(S.cost[g.id]||0))+')','bad'])}});
- const r=rent();S.cash+=revenue-r;
- log.push(['إيجار ومصاريف اليوم: '+r+' جنيه','bad']);
- const prof=revenue-cogs-r-spoiled;S.profit+=prof;S.hist.push(prof);
- log.push(['صافي ربح اليوم (بعد تكلفة البضاعة المباعة والإيجار والبضاعة التالفة): '+SG(prof,'خسارة')+' جنيه',prof>=0?'good':'bad']);
- S.log=log;S.phase='result';
- save();render();
+ hud();
 }
-function units(){return used()}
-function bankrupt(){return S.cash<0&&units()===0}
-function nextDay(){
- if(bankrupt()){S.phase='end';S.bk=1;save();render();return}
- if(S.day>=DAYS){S.phase='end';save();render();return}
- S.day++;rollDay();save();render();
+function save(){try{localStorage.setItem(SAVE,JSON.stringify({cash:G.cash,day:G.day,cap:G.cap}))}catch(e){}}
+function upCost(){return 150*(G.cap-4)}
+function endDay(){
+ G.run=false;const net=G.cash-G.startCash;
+ $('ovt').innerHTML='خلص اليوم <bdi>'+G.day+'</bdi><br>زباين اتخدموا: <bdi>'+G.served+'</bdi> · زباين مشيوا زعلانين: <bdi>'+G.missed+'</bdi><br>مبيعات: <bdi>'+G.earned+'</bdi> ج · مشتريات: <bdi>'+G.spent+'</bdi> ج<br>الصافي النهارده: '+(net<0?'خسارة <bdi>'+(-net)+'</bdi>':'<bdi>'+net+'</bdi>')+' ج<br>الفلوس دلوقتي: <bdi>'+G.cash+'</bdi> ج'+(G.carry.length?'<br>بضاعة معاك لسه: <bdi>'+G.carry.length+'</bdi>':'');
+ G.day++;save();const goal=G.cash>=2000;$('ovt').innerHTML+=(goal?'<br><b style="color:#ffd77a">مبروك! وصلت لـ 2000 ج وبقيت تاجر كبير في العتبة. كمّل لو عايز.</b>':'<br>الهدف: توصل لـ <bdi>2000</bdi> ج');
+ $('up').textContent='كبّر الشنطة +2 (سعة '+(G.cap+2)+') بـ '+upCost()+' ج';$('up').style.display='';
+ $('go').textContent='اليوم التالي';$('ov').classList.remove('off');
 }
-function upgradeCost(){return 1200*S.lvl}
-function upgrade(){const c=upgradeCost();if(S.cash<c||S.lvl>=3)return;S.cash-=c;S.invest+=c;S.lvl++;S.cap+=40;save();render()}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
-function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.day&&s.stock&&s.ev!=null)return s}catch(e){}return null}
-function newGame(){S=fresh();rollDay();save();render()}
-function worthExact(){return (S.cash+GOODS.reduce((a,g)=>a+(S.stock[g.id]||0)*(S.cost[g.id]||0),0))}
-function worth(){return Math.round(worthExact())}
-function rating(w){return w>=9000?'تاجر كبير! المعلم بتاع العتبة':w>=7000?'تاجر شاطر، شغلك ماشي':w>=5000?'مكسبك بسيط، لسه محتاج خبرة':'خسرت شوية، جرّب تاني بتسعير أحسن'}
-const $=(h)=>h;
+$('ovt').innerHTML='تاجر العتبة<br>'+(sv.day>1?'كملت من اليوم '+sv.day+' وعندك '+G.cash+' ج.<br>':'')+'امشي بين المخازن والدكاكين. اشتري بضاعة من المخزن (ادخل واقف قدام الصناديق واضغط تفاعل)، وارجع بيعها للزباين اللي واقفين قدام دكانك.';
+$('up').onclick=()=>{const c=upCost();if(G.cash<c){toast('الفلوس مش كفاية. محتاج '+c+' ج.');return}G.cash-=c;G.cap+=2;save();$('up').style.display='none';hud();toast('الشنطة بقت تشيل '+G.cap)};
+$('rs').onclick=()=>{try{localStorage.removeItem(SAVE)}catch(e){}location.reload()};
+if(sv.day>1)$('rs').style.display='';
+$('go').onclick=()=>{$('ov').classList.add('off');$('up').style.display='none';$('rs').style.display='none';newDay()};
+// update
+function walkTo(n,dt,tx,ty,sp){const dx=tx-n.x,dy=ty-n.y,d=Math.hypot(dx,dy);if(d<4)return true;n.x+=dx/d*sp*dt;n.y+=dy/d*sp*dt;n.ph+=dt*8;if(Math.abs(dx)>1)n.face=dx>0?1:-1;return false}
+function update(dt){
+ CART.x+=60*dt;CART.ph+=dt*6;if(CART.x>W+250)CART.x=-250;
+ for(const n of NPCS){
+  if(n.role==='walker'){if(n.pause>0){n.pause-=dt}else if(walkTo(n,dt,n.tx,n.ty,n.sp)||!n.tx){n.tx=rnd(60,W-60);n.ty=rnd(450,700);n.pause=Math.random()<.5?rnd(1,3):0}}
+ }
+ if(!G.run)return;
+ G.t+=dt;if(G.t>=G.dayLen){endDay();return}
+ G.spawn-=dt;if(G.spawn<=0){spawnCust();G.spawn=rnd(5,9)}
+ let ix=(keys['arrowright']||keys['d']?1:0)-(keys['arrowleft']||keys['a']?1:0)+jx,iy=(keys['arrowdown']||keys['s']?1:0)-(keys['arrowup']||keys['w']?1:0)+jy;
+ const m=Math.hypot(ix,iy);if(m>1){ix/=m;iy/=m}
+ const sp=150-(G.carry.length*4);
+ let nx=P.x+ix*sp*dt,ny=P.y+iy*sp*dt;
+ if(!hit(nx,P.y,12))P.x=nx;if(!hit(P.x,ny,12))P.y=ny;
+ if(m>.1){P.ph+=dt*10;if(Math.abs(ix)>.1)P.face=ix>0?1:-1}
+ for(const c of CUST){
+  if(c.state==='in'){if(walkTo(c,dt,c.slot.x,c.slot.y,c.sp)){c.state='wait'}}
+  else if(c.state==='wait'){c.pat-=dt;if(c.pat<=0){c.state='out';c.happy=0;G.missed++;c.tx=c.exit;c.ty=rnd(480,680);toast('زبون زهق ومشي')}}
+  else if(c.state==='out'){if(walkTo(c,dt,c.tx,c.ty,c.sp))c.dead=1}
+ }
+ for(let i=CUST.length-1;i>=0;i--)if(CUST[i].dead)CUST.splice(i,1);
+ hud();
+}
+// drawing
+function person(n,x,y,skin,body,kind,ph,face,extra){
+ const b=Math.sin(ph)*2;
+ ctx.fillStyle='rgba(0,0,0,.25)';ctx.beginPath();ctx.ellipse(x,y+2,11,4,0,0,7);ctx.fill();
+ ctx.fillStyle='#3a2a20';ctx.fillRect(x-5,y-8,4,8+Math.max(0,b));ctx.fillRect(x+1,y-8,4,8+Math.max(0,-b));
+ ctx.fillStyle=body;ctx.beginPath();ctx.roundRect(x-8,y-30+Math.abs(b)*.3,16,kind==='woman'||kind==='hajj'?26:20,4);ctx.fill();
+ ctx.fillStyle=skin;ctx.beginPath();ctx.arc(x,y-35+Math.abs(b)*.3,7,0,7);ctx.fill();
+ if(kind==='woman'){ctx.fillStyle=body;ctx.beginPath();ctx.arc(x,y-36,8,3.4,6.0);ctx.fill();ctx.fillRect(x-8,y-37,16,4)}
+ else if(kind==='hajj'){ctx.fillStyle='#fff';ctx.beginPath();ctx.ellipse(x,y-41,8,4,0,0,7);ctx.fill();ctx.fillStyle='#d8d0c0';ctx.fillRect(x-5,y-31,10,3)}
+ else{ctx.fillStyle='#2b1d12';ctx.beginPath();ctx.arc(x,y-38,6.5,3.3,6.1);ctx.fill()}
+ ctx.fillStyle='#222';ctx.fillRect(x+face*2-1,y-36,2,2);
+ if(extra)extra();
+}
+function crate(x,y,w,h){ctx.fillStyle='#a9763c';ctx.fillRect(x,y,w,h);ctx.strokeStyle='#6e4a22';ctx.lineWidth=2;ctx.strokeRect(x,y,w,h);ctx.beginPath();ctx.moveTo(x,y+h/2);ctx.lineTo(x+w,y+h/2);ctx.stroke()}
+function label(t,x,y,bg){ctx.font='bold 14px Tahoma,Arial';ctx.direction='rtl';ctx.textAlign='center';const w=ctx.measureText(t).width+14;ctx.fillStyle=bg||'rgba(40,25,10,.85)';ctx.beginPath();ctx.roundRect(x-w/2,y-12,w,22,6);ctx.fill();ctx.fillStyle='#fff';ctx.fillText(t,x,y+4)}
+function drawStall(x,y,c,t,w=180){
+ ctx.fillStyle='#6e4a22';ctx.fillRect(x+4,y+10,6,90);ctx.fillRect(x+w-10,y+10,6,90);
+ ctx.fillStyle='#8a5e30';ctx.fillRect(x,y+60,w,60);
+ for(let i=0;i<w;i+=30){ctx.fillStyle=(i/30)%2?c:'#f5f0e6';ctx.fillRect(x+i,y,30,34)}
+ ctx.fillStyle='rgba(0,0,0,.2)';ctx.fillRect(x,y+34,w,5);
+ for(let i=0;i<5;i++){ctx.fillStyle=['#e67e22','#f1c40f','#c0392b','#27ae60','#8e44ad'][i];ctx.beginPath();ctx.arc(x+20+i*34,y+58,9,0,7);ctx.fill()}
+ label(t,x+w/2,y-10);
+}
 function render(){
- const A=document.getElementById('app');let h='<h1>'+SHOP+' تاجر العتبة</h1>';
- if(!S){h+='<div class="card center"><h2>أهلاً يا معلم!</h2><p>معاك 5000 جنيه ومحل صغير في العتبة. اشتري بضاعة الصبح، سعّرها صح، وافتح المحل. قدامك '+DAYS+' يوم تكبّر فيهم رأس مالك.</p><button class="big" id="start">ابدأ لعبة جديدة</button>'+(load()?'<button class="big alt" id="cont">كمّل اللعبة المحفوظة</button>':'')+'</div>';A.innerHTML=h;
-  document.getElementById('start').onclick=newGame;const c=document.getElementById('cont');if(c)c.onclick=()=>{S=load();render()};return}
- h+='<div class="top"><div class="stat">اليوم<b>يوم '+N(S.day)+' من '+N(DAYS)+'</b></div><div class="stat">الفلوس<b class="'+(S.cash<0?'bad':'')+'">'+SG(S.cash,'مديون')+' ج</b></div><div class="stat">المخزن<b>'+N(used())+' من '+N(S.cap)+'</b></div><div class="stat">صافي الربح<b class="'+(S.profit>=0?'good':'bad')+'">'+SG(S.profit,'خسارة')+' ج</b></div></div>';
- if(S.phase==='end'){const w=worth();h+='<div class="card center"><h2>'+(S.bk?'أفلست! الفلوس خلصت ومعاكش بضاعة تبيعها':'انتهت اللعبة')+'</h2>'+(S.bk?'':'')+'<p>قيمة تجارتك: <b>'+SG(w,'مديون')+' جنيه</b> (فلوس + بضاعة بسعر التكلفة)</p><p>بدأت بـ '+N(S.start)+' · صافي الربح '+SG(S.profit,'خسارة')+' · إنفاق على تكبير المحل '+N(S.invest)+'</p><p>'+rating(w)+'</p><button class="big" id="again">العب من جديد</button></div>';A.innerHTML=h;document.getElementById('again').onclick=newGame;return}
- const ev=EVENTS[S.ev];h+='<div class="card ev"><b>خبر النهارده:</b> '+ev.t+'</div>';
- if(S.phase==='plan'){
-  h+='<div class="card"><h2>سوق الجملة والتسعير</h2>';
-  GOODS.forEach(g=>{const m=Math.round(mktPrice(g)),w=S.wh[g.id];
-   h+='<div class="row" data-g="'+g.id+'"><div class="nm">'+SV[g.id]+' '+g.n+'</div><div class="info">جملة: <b>'+N(w)+'</b> ج · سعر السوق حوالي '+N(m)+' ج · معاك: '+N(S.stock[g.id]||0)+(g.spoil?' (بيبوظ)':'')+'</div>'+
-   '<div class="pr">شراء: <button class="sm alt" dir="ltr" data-a="b-5" data-g="'+g.id+'">−5</button><button class="sm alt" dir="ltr" data-a="b-1" data-g="'+g.id+'">−</button><span>'+N(S.buy[g.id])+'</span><button class="sm" dir="ltr" data-a="b+1" data-g="'+g.id+'">+</button><button class="sm" dir="ltr" data-a="b+5" data-g="'+g.id+'">+5</button></div>'+
-   '<div class="pr">سعر البيع: <button class="sm alt" dir="ltr" data-a="p-1" data-g="'+g.id+'">−</button><span>'+N(S.price[g.id])+'</span><button class="sm alt" dir="ltr" data-a="p+1" data-g="'+g.id+'">+</button></div></div>'});
-  if(S.cash<0)h+='<p class="bad">إنت مديون '+N(Math.round(-S.cash))+' ج. الشراء متوقف لحد ما تبيع بضاعتك وترجع فلوسك موجبة. لو خلصت البضاعة وإنت مديون، تفلس.</p>';
-  h+='<p>تكلفة الشراء: <b>'+N(plannedCost())+'</b> ج · إيجار اليوم: '+N(rent())+' ج</p><button class="big" id="open">افتح المحل</button>';
-  if(S.lvl<3)h+='<button class="big alt" id="up"'+(S.cash<upgradeCost()?' disabled':'')+'>كبّر المحل (مخزن +40 وزباين أكتر) - '+N(upgradeCost())+' ج</button>';
-  h+='</div>';
- }else{
-  h+='<div class="card log"><h2>نتيجة اليوم '+S.day+'</h2>'+S.log.map(l=>'<div class="'+l[1]+'">'+l[0]+'</div>').join('')+'<button class="big" id="next">'+(S.day>=DAYS?'شوف النتيجة النهائية':'اليوم التالي')+'</button></div>';
+ const dpr=Math.min(devicePixelRatio||1,2),w=innerWidth,h=innerHeight;
+ if(cv.width!==w*dpr||cv.height!==h*dpr){cv.width=w*dpr;cv.height=h*dpr}
+ const viewW=w<h?460:900,zoom=w/viewW;
+ ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='#2b2118';ctx.fillRect(0,0,w,h);
+ let cx=P.x-w/zoom/2,cy=P.y-h/zoom/2;cx=Math.max(0,Math.min(W-w/zoom,cx));cy=Math.max(0,Math.min(H-h/zoom,cy));
+ if(w/zoom>W)cx=-(w/zoom-W)/2;if(h/zoom>H)cy=-(h/zoom-H)/2;
+ ctx.setTransform(dpr*zoom,0,0,dpr*zoom,-cx*dpr*zoom,-cy*dpr*zoom);
+ // ground
+ ctx.fillStyle='#d9c08f';ctx.fillRect(0,0,W,H);
+ ctx.fillStyle='#b99a69';ctx.fillRect(0,410,W,320);
+ ctx.fillStyle='rgba(90,60,30,.18)';for(let y=420;y<720;y+=26)for(let x=((y/26)%2)*20;x<W;x+=40){ctx.fillRect(x,y,36,22)}
+ ctx.fillStyle='#e8dcc0';ctx.fillRect(0,400,W,10);ctx.fillRect(0,730,W,10);
+ // warehouse floors
+ for(const x of[80,620]){ctx.fillStyle='#8c6b45';ctx.fillRect(x,80,400,300);ctx.fillStyle='rgba(0,0,0,.12)';for(let i=0;i<400;i+=40)ctx.fillRect(x+i,80,2,300)}
+ // walls
+ ctx.fillStyle='#c9b79a';for(const s of S.slice(0,10)){ctx.fillRect(s[0],s[1],s[2],s[3])}
+ ctx.strokeStyle='#6e5a3c';ctx.lineWidth=2;for(const s of S.slice(0,10))ctx.strokeRect(s[0],s[1],s[2],s[3]);
+ DECO.forEach(d=>drawStall(d.x,d.y,d.c,d.t));
+ // stacks
+ for(const s of STACKS){
+  for(let r=0;r<2;r++)for(let c=0;c<3;c++){const x=s.x-45+c*30,y=s.y-30+r*30;crate(x+1,y+1,28,28);itemIcon(ctx,s.id,x+15,y+15,1.05)}
+  label(ITEMS[s.id].n+' '+price(s.id)+' ج',s.x,s.y-48,'rgba(110,50,20,.92)');
  }
- h+='<div class="center"><button class="sm alt" id="reset">لعبة جديدة</button></div>';
- A.innerHTML=h;
- A.querySelectorAll('button[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a,id=b.dataset.g,k=a[0],s=a[1],v=+a.slice(2);
-  if(k==='b')setBuy(id,S.buy[id]+(s==='+'?v:-v));else setPrice(id,S.price[id]+(s==='+'?v:-v))});
- const o=(i,f)=>{const e=document.getElementById(i);if(e)e.onclick=f};
- o('open',openShop);o('next',nextDay);o('up',upgrade);o('reset',()=>{if(confirm('تبدأ لعبة جديدة؟'))newGame()});
+ // player stall
+ const st=STALL;ctx.fillStyle='#7a5230';ctx.fillRect(st.x,st.y,st.w,st.h);ctx.fillStyle='#e6c88a';ctx.fillRect(st.x,st.y,st.w,10);
+ for(let i=0;i<st.w;i+=35){ctx.fillStyle=(i/35)%2?'#e67e22':'#fff3d6';ctx.fillRect(st.x+i,st.y+60,35,30)}
+ const ids=Object.keys(ITEMS);ids.forEach((id,i)=>{crate(st.x+22+i*64,st.y+14,44,34);itemIcon(ctx,id,st.x+44+i*64,st.y+31,1.3)});
+ label('دكانك',st.x+st.w/2,st.y+112,'rgba(180,90,10,.95)');
+ // entities sorted
+ const ents=[];
+ NPCS.forEach(n=>ents.push({y:n.y,d:()=>person(n,n.x,n.y,n.skin,n.body,n.kind,n.ph,n.face,n.box?()=>{crate(n.x-11,n.y-60,22,16)}:null)}));
+ CUST.forEach(n=>ents.push({y:n.y,d:()=>{person(n,n.x,n.y,n.skin,n.body,n.kind,n.ph,n.face);
+  if(n.state==='wait'){const bx=n.x,by=n.y-66;ctx.fillStyle='#fff';ctx.beginPath();ctx.roundRect(bx-18,by-14,36,32,8);ctx.fill();itemIcon(ctx,n.want,bx,by+1,1.3);
+   ctx.fillStyle='#ddd';ctx.fillRect(bx-16,by+13,32,4);const f=n.pat/n.maxPat;ctx.fillStyle=f>.5?'#2ecc71':f>.25?'#f1c40f':'#e74c3c';ctx.fillRect(bx-16,by+13,32*f,4)}
+  if(n.state==='out'){ctx.fillStyle=n.happy?'#2ecc71':'#e74c3c';ctx.font='bold 20px Arial';ctx.textAlign='center';ctx.fillText(n.happy?'✓':'✗',n.x,n.y-58)}}}));
+ ents.push({y:CART.y+30,d:()=>{const x=CART.x,y=CART.y;ctx.fillStyle='rgba(0,0,0,.25)';ctx.beginPath();ctx.ellipse(x,y+34,70,8,0,0,7);ctx.fill();
+  ctx.fillStyle='#8a5e30';ctx.fillRect(x-60,y-10,70,34);ctx.strokeStyle='#5a3a18';ctx.lineWidth=2;ctx.strokeRect(x-60,y-10,70,34);
+  ctx.fillStyle='#a9763c';for(let i=0;i<3;i++){crate(x-56+i*22,y-26,20,16);}
+  ctx.fillStyle='#222';for(const wx of[-45,-5]){ctx.beginPath();ctx.arc(x+wx,y+26,10,0,7);ctx.fill();ctx.strokeStyle='#888';ctx.beginPath();ctx.moveTo(x+wx,y+16);ctx.lineTo(x+wx,y+36);ctx.stroke()}
+  ctx.fillStyle='#8d8d8d';ctx.beginPath();ctx.ellipse(x+46,y+8,20,12,0,0,7);ctx.fill();ctx.fillRect(x+60,y-14,7,22);ctx.beginPath();ctx.ellipse(x+66,y-14,8,6,.3,0,7);ctx.fill();
+  const l=Math.sin(CART.ph)*4;ctx.fillRect(x+34,y+14,4,14+l);ctx.fillRect(x+54,y+14,4,14-l);
+  person({},x-10,y-8,'#b9814f','#556b2f','man',CART.ph,1);}});
+ ents.push({y:P.y,d:()=>person(P,P.x,P.y,'#e0ac69','#1f4e79','man',P.ph,P.face,()=>{
+  ctx.fillStyle='#c33';ctx.fillRect(P.x-8,P.y-41,16,4);
+  G.carry.forEach((id,i)=>{const bx=P.x-14+(i%3)*10,by=P.y-52-Math.floor(i/3)*14;itemIcon(ctx,id,bx+5,by,.8)})})});
+ ents.sort((a,b)=>a.y-b.y).forEach(e=>e.d());
+ // roofs over warehouses when player not inside
+ for(const x of[80,620]){const inside=P.x>x&&P.x<x+400&&P.y>80&&P.y<380;ctx.fillStyle=inside?'rgba(60,40,20,0)':'rgba(120,70,40,.0)';ctx.fillRect(x,80,400,300)}
+ // names
+ ctx.setTransform(dpr*zoom,0,0,dpr*zoom,-cx*dpr*zoom,-cy*dpr*zoom);
+ label('مخزن الحاج محمود: خضار وتمر',280,60,'rgba(90,60,20,.9)');label('مخزن الحاج سيد: شاي وقماش',820,60,'rgba(30,70,110,.9)');
+ NPCS.filter(n=>n.role==='owner').forEach(n=>label(n.name,n.x,n.y-52,'rgba(0,0,0,.6)'));
+ // interaction marker
+ const c=G.run&&near();if(c){ctx.strokeStyle='#ffd77a';ctx.lineWidth=3;ctx.setLineDash([6,5]);ctx.beginPath();ctx.arc(c.x,c.y,Math.min(c.r,60),0,7);ctx.stroke();ctx.setLineDash([])}
+ // dusk tint
+ const f=Math.max(0,(G.t/G.dayLen-.6)/.4);ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='rgba(230,110,30,'+(f*.28)+')';ctx.fillRect(0,0,w,h);
 }
-window.__g={worthExact,get S(){return S},newGame,setBuy,setPrice,openShop,nextDay,upgrade,load,render,GOODS};
-S=load();render();
+let last=performance.now();
+function loop(t){const dt=Math.min(.05,(t-last)/1000);last=t;update(dt);render();requestAnimationFrame(loop)}
+G.rv={tom:.5,dat:.5,tea:.5,fab:.5};hud();requestAnimationFrame(loop);
+window.__g={G,P,CUST,NPCS,STACKS,STALL,act,near,newDay,update,price,retail,endDay,spawnCust};
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>

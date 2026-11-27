@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#c8841a"><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAADEUlEQVR4nO3bvWoUURiA4YkELyB9KjuDtSJiZRdY6xSCpZ1NCi/BwsbOUrBIbSCdlZXW1rkVsRgIgjHqvrszs/g85c7OnAP78rF/s3d0eDDAum7NvQF2m4BIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEj2J1jj6T2ZzuPjt+/bXsJLSyIgEgGRCIhEQCQCIhEQyRTfA60e3i6n33/5qZz+9e2TXVy6rz4Mw8e7j+IV/sgEIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASPaODg+2vcaXzx+2vQTXevD42baXMIFIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGR7M+9AYZhGM7eHP/64MnpxfQ7+VcCmtmYzmp153eHFp6RgGZzQzqj8dDCMxLQPM7eHN+Qzs+uMlpmQ/9pQK+ev9j4NV+/f/eXz/z7eq6sVneW2ZBPYVNbo57R2NDG9xMJaFJr1zNaYEMCIhHQdOL4GS1tCAmIREAT2cj4GS1qCAmIREAkAiIREImASAREIiASAU3k5PTi/PxyI5c6P79czs/yAiIR0HQ2MoQWNX4GAREJaFJxCC1t/AwCmt7aDS2wnkFAs1ijoWXWM/y3f6qf3cnpxR9v6xmNqS2znkFAMxqbuCGjhaczEtDMfs7o2kMLJ6BF2IlWruVNNImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREMne0eHB3Htgh5lAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERPIDJip7aGFZhjAAAAAASUVORK5CYII="><link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAADEUlEQVR4nO3bvWoUURiA4YkELyB9KjuDtSJiZRdY6xSCpZ1NCi/BwsbOUrBIbSCdlZXW1rkVsRgIgjHqvrszs/g85c7OnAP78rF/s3d0eDDAum7NvQF2m4BIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEj2J1jj6T2ZzuPjt+/bXsJLSyIgEgGRCIhEQCQCIhEQyRTfA60e3i6n33/5qZz+9e2TXVy6rz4Mw8e7j+IV/sgEIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASPaODg+2vcaXzx+2vQTXevD42baXMIFIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGR7M+9AYZhGM7eHP/64MnpxfQ7+VcCmtmYzmp153eHFp6RgGZzQzqj8dDCMxLQPM7eHN+Qzs+uMlpmQ/9pQK+ev9j4NV+/f/eXz/z7eq6sVneW2ZBPYVNbo57R2NDG9xMJaFJr1zNaYEMCIhHQdOL4GS1tCAmIREAT2cj4GS1qCAmIREAkAiIREImASAREIiASAU3k5PTi/PxyI5c6P79czs/yAiIR0HQ2MoQWNX4GAREJaFJxCC1t/AwCmt7aDS2wnkFAs1ijoWXWM/y3f6qf3cnpxR9v6xmNqS2znkFAMxqbuCGjhaczEtDMfs7o2kMLJ6BF2IlWruVNNImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREMne0eHB3Htgh5lAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERPIDJip7aGFZhjAAAAAASUVORK5CYII=">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<title>تاجر العتبة</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#2b1d12;color:#3a2412;font-family:Tahoma,"Segoe UI",Arial,sans-serif;min-height:100vh}
+#app{max-width:760px;margin:0 auto;padding:12px;padding-bottom:40px}
+.card{background:#f6e7c8;border-radius:14px;padding:12px;margin:10px 0;box-shadow:0 2px 0 #0004}
+h1{color:#ffd277;text-align:center;margin:8px 0}h2{margin:4px 0 8px;font-size:18px}
+.top{display:flex;gap:6px;flex-wrap:wrap}.stat{flex:1;min-width:90px;background:#fff3d6;border-radius:10px;padding:6px;text-align:center;font-size:13px}
+.stat b{display:block;font-size:17px}
+button{font:inherit;border:0;border-radius:10px;padding:10px 14px;background:#c8841a;color:#fff;font-weight:bold;cursor:pointer;min-height:44px}
+button:disabled{opacity:.4;cursor:not-allowed}button.alt{background:#6b3f1d}button.big{width:100%;font-size:18px;margin-top:8px}button.sm{padding:6px 10px;min-height:38px}
+.row{display:flex;align-items:center;gap:6px;padding:8px 0;border-bottom:1px solid #0002;flex-wrap:wrap}.row:last-child{border:0}
+.row .nm{flex:1 1 120px;font-weight:bold}.row .info{font-size:12px;opacity:.85;flex:2 1 160px}
+.ev{background:#fff3d6;border-right:5px solid #c8841a}.good{color:#1c7a2d}.bad{color:#b3261e}
+.center{text-align:center}.log div{padding:3px 0;font-size:14px}
+.pr{display:flex;align-items:center;gap:4px}.pr span{min-width:54px;text-align:center;font-weight:bold}
+</style></head><body><div id="app"></div>
+<script>
+'use strict';
+const DAYS=14,KEY='ataba-trader-save-v1';
+const GOODS=[
+{id:'tom',n:'طماطم',cost:10,mkt:14,spoil:.5},
+{id:'rice',n:'رز',cost:28,mkt:36,spoil:0},
+{id:'sugar',n:'سكر',cost:30,mkt:38,spoil:0},
+{id:'oil',n:'زيت',cost:60,mkt:75,spoil:0},
+{id:'tea',n:'شاي',cost:45,mkt:58,spoil:0},
+{id:'soap',n:'صابون',cost:15,mkt:20,spoil:0}];
+const EVENTS=[
+{t:'يوم عادي في العتبة. الزباين ماشية طبيعي.',d:{},all:1},
+{t:'موسم رمضان قرب! الزباين بتشتري أكتر، والرز والسكر والزيت غلُوا.',all:1.5,p:{rice:1.2,sugar:1.25,oil:1.15}},
+{t:'الجو حر والمعروض من الطماطم قليل. السعر طلع.',all:1,p:{tom:1.5},dem:{tom:.8}},
+{t:'تجار الجملة عاملين خصم على الزيت والشاي!',all:1,p:{oil:.8,tea:.8}},
+{t:'مطر ومشاوير قليلة. الزباين أقل النهارده.',all:.65},
+{t:'أول الشهر والمرتبات نزلت. الزباين مبسوطة وبتشتري.',all:1.4},
+{t:'أزمة سكر في السوق. السعر غالي والطلب عليه عالي.',all:1,p:{sugar:1.4},dem:{sugar:1.4}},
+{t:'حملة تنضيف في الحي. الصابون عليه إقبال.',all:1,dem:{soap:1.8}},
+{t:'مفتش التموين عدّى وراجع الأسعار. اللي بيبالغ بيخسر زباين.',all:1,strict:1}];
+const SV={
+tom:'<svg viewBox="0 0 32 32" width="28" height="28"><circle cx="16" cy="18" r="11" fill="#d62d20"/><path d="M10 9l6 4 6-4-3-3-3 2-3-2z" fill="#2e8b3a"/></svg>',
+rice:'<svg viewBox="0 0 32 32" width="28" height="28"><path d="M4 14h24a12 12 0 01-24 0z" fill="#8a5a2b"/><path d="M6 14a10 7 0 0120 0z" fill="#fff"/></svg>',
+sugar:'<svg viewBox="0 0 32 32" width="28" height="28"><rect x="5" y="14" width="12" height="12" fill="#fff" stroke="#999"/><rect x="16" y="10" width="11" height="11" fill="#f4f4f4" stroke="#999"/></svg>',
+oil:'<svg viewBox="0 0 32 32" width="28" height="28"><rect x="11" y="3" width="10" height="6" fill="#555"/><rect x="8" y="9" width="16" height="21" rx="4" fill="#e8b923"/></svg>',
+tea:'<svg viewBox="0 0 32 32" width="28" height="28"><path d="M5 12h18v8a8 8 0 01-8 8h-2a8 8 0 01-8-8z" fill="#8b4a1e"/><path d="M23 14h3a3 3 0 010 7h-3" fill="none" stroke="#8b4a1e" stroke-width="2.5"/></svg>',
+soap:'<svg viewBox="0 0 32 32" width="28" height="28"><rect x="4" y="11" width="24" height="14" rx="6" fill="#4aa3df"/><circle cx="24" cy="7" r="3" fill="#bfe3f7"/></svg>'};
+const SHOP='<svg viewBox="0 0 32 32" width="30" height="30" style="vertical-align:middle"><rect x="4" y="14" width="24" height="14" fill="#f3dfb5"/><path d="M3 14l2-8h22l2 8z" fill="#c8841a"/><rect x="13" y="19" width="6" height="9" fill="#6b3f1d"/></svg>';
+const SG=(v,neg)=>{v=Math.round(v);return v<0?neg+' '+N(-v):N(v)};
+const N=x=>'<bdi dir="ltr">'+x+'</bdi>';
+const rnd=(a,b)=>a+Math.random()*(b-a);
+let S=null;
+function fresh(){return{day:1,cash:5000,cap:60,lvl:1,stock:{},cost:{},price:{},buy:{},wh:{},ev:null,phase:'plan',log:[],sold:0,profit:0,hist:[],invest:0,start:5000,best:0,started:Date.now()}}
+function rollDay(){
+ const ev=Math.random()<.2&&S.day>1?EVENTS[0]:EVENTS[S.day===1?0:1+Math.floor(Math.random()*(EVENTS.length-1))];
+ S.ev=EVENTS.indexOf(ev);
+ GOODS.forEach(g=>{const m=(ev.p&&ev.p[g.id])||1;S.wh[g.id]=Math.max(1,Math.round(g.cost*m*rnd(.92,1.1)));
+  S.buy[g.id]=0; if(S.price[g.id]==null)S.price[g.id]=g.mkt;});
+ S.phase='plan';
+}
+function mktPrice(g){const ev=EVENTS[S.ev];return g.mkt*((ev.p&&ev.p[g.id])||1)}
+function used(){return GOODS.reduce((a,g)=>a+(S.stock[g.id]||0),0)}
+function plannedQty(){return GOODS.reduce((a,g)=>a+(S.buy[g.id]||0),0)}
+function plannedCost(){return GOODS.reduce((a,g)=>a+(S.buy[g.id]||0)*S.wh[g.id],0)}
+function setBuy(id,q){
+ q=Math.max(0,Math.floor(q));const other=plannedCost()-S.buy[id]*S.wh[id];
+ const space=S.cap-used()-(plannedQty()-S.buy[id]);
+ const byCash=Math.floor((S.cash-other)/S.wh[id]);
+ S.buy[id]=Math.max(0,Math.min(q,space,byCash));render();
+}
+function setPrice(id,p){S.price[id]=Math.max(1,Math.min(999,Math.round(p)));render()}
+function rent(){return 100*S.lvl}
+function openShop(){
+ if(S.phase!=='plan')return;
+ const ev=EVENTS[S.ev];let log=[];
+ // buy
+ let spent=0;GOODS.forEach(g=>{const q=S.buy[g.id]||0;if(!q)return;
+  const c=q*S.wh[g.id];spent+=c;const old=S.stock[g.id]||0,oc=S.cost[g.id]||0;
+  S.stock[g.id]=old+q;S.cost[g.id]=(old*oc+c)/(old+q);S.buy[g.id]=0;});
+ S.cash-=spent;if(spent)log.push(['اشتريت بضاعة بـ '+spent+' جنيه','']);
+ // sell
+ const base=Math.round(30*(1+(S.lvl-1)*.35)*ev.all);
+ const n=Math.max(5,Math.round(base*rnd(.85,1.15)));
+ let revenue=0,sold=0,lost=0,cogs=0;const per={};
+ for(let i=0;i<n;i++){
+  const w=GOODS.map(g=>(ev.dem&&ev.dem[g.id])||1);let t=w.reduce((a,b)=>a+b,0)*Math.random(),k=0;
+  while(k<w.length-1&&t>w[k]){t-=w[k];k++}
+  const g=GOODS[k],m=mktPrice(g),p=S.price[g.id];
+  const ratio=p/m;const tol=ev.strict?1.08:1.25;
+  let prob=ratio<=1?1:Math.max(0,1-(ratio-1)*(1/(tol-1)));
+  if(ratio<.8)prob=1;
+  if(Math.random()>prob){lost++;continue}
+  const have=S.stock[g.id]||0;if(have<=0){lost++;continue}
+  const q=Math.min(have,1+Math.floor(Math.random()*3));
+  S.stock[g.id]-=q;revenue+=q*p;cogs+=q*(S.cost[g.id]||0);sold+=q;per[g.id]=(per[g.id]||0)+q;
+ }
+ S.sold+=sold;
+ log.push(['بعت '+sold+' قطعة بإيراد '+revenue+' جنيه (ربح المبيعات قبل المصاريف: '+SG(revenue-cogs,'خسارة')+')','good']);
+ if(lost)log.push(['خسرت '+lost+' زبون (بضاعة خلصت أو السعر عالي)',lost>8?'bad':'']);
+ // spoil
+ let spoiled=0;GOODS.forEach(g=>{if(g.spoil&&S.stock[g.id]){const x=Math.ceil(S.stock[g.id]*g.spoil);S.stock[g.id]-=x;spoiled+=x*(S.cost[g.id]||0);log.push(['باظ '+x+' '+g.n+' (خسارة '+Math.round(x*(S.cost[g.id]||0))+')','bad'])}});
+ const r=rent();S.cash+=revenue-r;
+ log.push(['إيجار ومصاريف اليوم: '+r+' جنيه','bad']);
+ const prof=revenue-cogs-r-spoiled;S.profit+=prof;S.hist.push(prof);
+ log.push(['صافي ربح اليوم (بعد تكلفة البضاعة المباعة والإيجار والبضاعة التالفة): '+SG(prof,'خسارة')+' جنيه',prof>=0?'good':'bad']);
+ S.log=log;S.phase='result';
+ save();render();
+}
+function units(){return used()}
+function bankrupt(){return S.cash<0&&units()===0}
+function nextDay(){
+ if(bankrupt()){S.phase='end';S.bk=1;save();render();return}
+ if(S.day>=DAYS){S.phase='end';save();render();return}
+ S.day++;rollDay();save();render();
+}
+function upgradeCost(){return 1200*S.lvl}
+function upgrade(){const c=upgradeCost();if(S.cash<c||S.lvl>=3)return;S.cash-=c;S.invest+=c;S.lvl++;S.cap+=40;save();render()}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.day&&s.stock&&s.ev!=null)return s}catch(e){}return null}
+function newGame(){S=fresh();rollDay();save();render()}
+function worthExact(){return (S.cash+GOODS.reduce((a,g)=>a+(S.stock[g.id]||0)*(S.cost[g.id]||0),0))}
+function worth(){return Math.round(worthExact())}
+function rating(w){return w>=9000?'تاجر كبير! المعلم بتاع العتبة':w>=7000?'تاجر شاطر، شغلك ماشي':w>=5000?'مكسبك بسيط، لسه محتاج خبرة':'خسرت شوية، جرّب تاني بتسعير أحسن'}
+const $=(h)=>h;
+function render(){
+ const A=document.getElementById('app');let h='<h1>'+SHOP+' تاجر العتبة</h1>';
+ if(!S){h+='<div class="card center"><h2>أهلاً يا معلم!</h2><p>معاك 5000 جنيه ومحل صغير في العتبة. اشتري بضاعة الصبح، سعّرها صح، وافتح المحل. قدامك '+DAYS+' يوم تكبّر فيهم رأس مالك.</p><button class="big" id="start">ابدأ لعبة جديدة</button>'+(load()?'<button class="big alt" id="cont">كمّل اللعبة المحفوظة</button>':'')+'</div>';A.innerHTML=h;
+  document.getElementById('start').onclick=newGame;const c=document.getElementById('cont');if(c)c.onclick=()=>{S=load();render()};return}
+ h+='<div class="top"><div class="stat">اليوم<b>يوم '+N(S.day)+' من '+N(DAYS)+'</b></div><div class="stat">الفلوس<b class="'+(S.cash<0?'bad':'')+'">'+SG(S.cash,'مديون')+' ج</b></div><div class="stat">المخزن<b>'+N(used())+' من '+N(S.cap)+'</b></div><div class="stat">صافي الربح<b class="'+(S.profit>=0?'good':'bad')+'">'+SG(S.profit,'خسارة')+' ج</b></div></div>';
+ if(S.phase==='end'){const w=worth();h+='<div class="card center"><h2>'+(S.bk?'أفلست! الفلوس خلصت ومعاكش بضاعة تبيعها':'انتهت اللعبة')+'</h2>'+(S.bk?'':'')+'<p>قيمة تجارتك: <b>'+SG(w,'مديون')+' جنيه</b> (فلوس + بضاعة بسعر التكلفة)</p><p>بدأت بـ '+N(S.start)+' · صافي الربح '+SG(S.profit,'خسارة')+' · إنفاق على تكبير المحل '+N(S.invest)+'</p><p>'+rating(w)+'</p><button class="big" id="again">العب من جديد</button></div>';A.innerHTML=h;document.getElementById('again').onclick=newGame;return}
+ const ev=EVENTS[S.ev];h+='<div class="card ev"><b>خبر النهارده:</b> '+ev.t+'</div>';
+ if(S.phase==='plan'){
+  h+='<div class="card"><h2>سوق الجملة والتسعير</h2>';
+  GOODS.forEach(g=>{const m=Math.round(mktPrice(g)),w=S.wh[g.id];
+   h+='<div class="row" data-g="'+g.id+'"><div class="nm">'+SV[g.id]+' '+g.n+'</div><div class="info">جملة: <b>'+N(w)+'</b> ج · سعر السوق حوالي '+N(m)+' ج · معاك: '+N(S.stock[g.id]||0)+(g.spoil?' (بيبوظ)':'')+'</div>'+
+   '<div class="pr">شراء: <button class="sm alt" dir="ltr" data-a="b-5" data-g="'+g.id+'">−5</button><button class="sm alt" dir="ltr" data-a="b-1" data-g="'+g.id+'">−</button><span>'+N(S.buy[g.id])+'</span><button class="sm" dir="ltr" data-a="b+1" data-g="'+g.id+'">+</button><button class="sm" dir="ltr" data-a="b+5" data-g="'+g.id+'">+5</button></div>'+
+   '<div class="pr">سعر البيع: <button class="sm alt" dir="ltr" data-a="p-1" data-g="'+g.id+'">−</button><span>'+N(S.price[g.id])+'</span><button class="sm alt" dir="ltr" data-a="p+1" data-g="'+g.id+'">+</button></div></div>'});
+  if(S.cash<0)h+='<p class="bad">إنت مديون '+N(Math.round(-S.cash))+' ج. الشراء متوقف لحد ما تبيع بضاعتك وترجع فلوسك موجبة. لو خلصت البضاعة وإنت مديون، تفلس.</p>';
+  h+='<p>تكلفة الشراء: <b>'+N(plannedCost())+'</b> ج · إيجار اليوم: '+N(rent())+' ج</p><button class="big" id="open">افتح المحل</button>';
+  if(S.lvl<3)h+='<button class="big alt" id="up"'+(S.cash<upgradeCost()?' disabled':'')+'>كبّر المحل (مخزن +40 وزباين أكتر) - '+N(upgradeCost())+' ج</button>';
+  h+='</div>';
+ }else{
+  h+='<div class="card log"><h2>نتيجة اليوم '+S.day+'</h2>'+S.log.map(l=>'<div class="'+l[1]+'">'+l[0]+'</div>').join('')+'<button class="big" id="next">'+(S.day>=DAYS?'شوف النتيجة النهائية':'اليوم التالي')+'</button></div>';
+ }
+ h+='<div class="center"><button class="sm alt" id="reset">لعبة جديدة</button></div>';
+ A.innerHTML=h;
+ A.querySelectorAll('button[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a,id=b.dataset.g,k=a[0],s=a[1],v=+a.slice(2);
+  if(k==='b')setBuy(id,S.buy[id]+(s==='+'?v:-v));else setPrice(id,S.price[id]+(s==='+'?v:-v))});
+ const o=(i,f)=>{const e=document.getElementById(i);if(e)e.onclick=f};
+ o('open',openShop);o('next',nextDay);o('up',upgrade);o('reset',()=>{if(confirm('تبدأ لعبة جديدة؟'))newGame()});
+}
+window.__g={worthExact,get S(){return S},newGame,setBuy,setPrice,openShop,nextDay,upgrade,load,render,GOODS};
+S=load();render();
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>

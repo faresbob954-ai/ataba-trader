@@ -203,13 +203,15 @@ function drawStall(x,y,c,t,w=180){
  label(t,x+w/2,y-10);
 }
 function render(){
- const dpr=Math.min(devicePixelRatio||1,2),w=innerWidth,h=innerHeight;
- if(cv.width!==w*dpr||cv.height!==h*dpr){cv.width=w*dpr;cv.height=h*dpr}
+ const dpr=Math.min(devicePixelRatio||1,2),w=innerWidth,H0=innerHeight,top=Math.ceil($('hud').getBoundingClientRect().height)+4,h=H0-top;
+ $('toast').style.top=(top+6)+'px';
+ ctx.save();
+ if(cv.width!==w*dpr||cv.height!==H0*dpr){cv.width=w*dpr;cv.height=H0*dpr}
  const viewW=w<h?460:900,zoom=w/viewW;
- ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='#2b2118';ctx.fillRect(0,0,w,h);
+ ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='#2b2118';ctx.fillRect(0,0,w,H0);ctx.beginPath();ctx.rect(0,top,w,h);ctx.clip();
  let cx=P.x-w/zoom/2,cy=P.y-h/zoom/2;cx=Math.max(0,Math.min(W-w/zoom,cx));cy=Math.max(0,Math.min(H-h/zoom,cy));
  if(w/zoom>W)cx=-(w/zoom-W)/2;if(h/zoom>H)cy=-(h/zoom-H)/2;
- ctx.setTransform(dpr*zoom,0,0,dpr*zoom,-cx*dpr*zoom,-cy*dpr*zoom);
+ ctx.setTransform(dpr*zoom,0,0,dpr*zoom,-cx*dpr*zoom,(top-cy*zoom)*dpr);
  // ground
  ctx.fillStyle='#d9c08f';ctx.fillRect(0,0,W,H);
  ctx.fillStyle='#b99a69';ctx.fillRect(0,410,W,320);
@@ -252,13 +254,14 @@ function render(){
  // roofs over warehouses when player not inside
  for(const x of[80,620]){const inside=P.x>x&&P.x<x+400&&P.y>80&&P.y<380;ctx.fillStyle=inside?'rgba(60,40,20,0)':'rgba(120,70,40,.0)';ctx.fillRect(x,80,400,300)}
  // names
- ctx.setTransform(dpr*zoom,0,0,dpr*zoom,-cx*dpr*zoom,-cy*dpr*zoom);
+ ctx.setTransform(dpr*zoom,0,0,dpr*zoom,-cx*dpr*zoom,(top-cy*zoom)*dpr);
  label('مخزن الحاج محمود: خضار وتمر',280,60,'rgba(90,60,20,.9)');label('مخزن الحاج سيد: شاي وقماش',820,60,'rgba(30,70,110,.9)');
  NPCS.filter(n=>n.role==='owner').forEach(n=>label(n.name,n.x,n.y-52,'rgba(0,0,0,.6)'));
  // interaction marker
  const c=G.run&&near();if(c){ctx.strokeStyle='#ffd77a';ctx.lineWidth=3;ctx.setLineDash([6,5]);ctx.beginPath();ctx.arc(c.x,c.y,Math.min(c.r,60),0,7);ctx.stroke();ctx.setLineDash([])}
  // dusk tint
- const f=Math.max(0,(G.t/G.dayLen-.6)/.4);ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='rgba(230,110,30,'+(f*.28)+')';ctx.fillRect(0,0,w,h);
+ const f=Math.max(0,(G.t/G.dayLen-.6)/.4);ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='rgba(230,110,30,'+(f*.28)+')';ctx.fillRect(0,top,w,h);
+ ctx.restore();
 }
 let last=performance.now();
 function loop(t){const dt=Math.min(.05,(t-last)/1000);last=t;update(dt);render();requestAnimationFrame(loop)}
